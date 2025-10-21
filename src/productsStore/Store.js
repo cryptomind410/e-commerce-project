@@ -1,4 +1,4 @@
-
+//Store for project
 
 export const store = [
     // best sellers 4
